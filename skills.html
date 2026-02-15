@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skills | Kaarthik Kishore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <span>K</span>K
+            <button class="theme-toggle">⚡</button>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html" class="active">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="skills-hero">
+        <h1>Performance Dashboard</h1>
+        <p>Technical Telemetry & Engineering Precision</p>
+    </section>
+
+    <!-- CIRCULAR GAUGES -->
+    <section class="gauge-section">
+
+        <div class="gauge-card">
+            <div class="gauge" data-percent="95">
+                <svg>
+                    <circle cx="70" cy="70" r="60"></circle>
+                    <circle cx="70" cy="70" r="60" class="progress"></circle>
+                </svg>
+                <div class="gauge-text">HTML</div>
+            </div>
+        </div>
+
+        <div class="gauge-card">
+            <div class="gauge" data-percent="90">
+                <svg>
+                    <circle cx="70" cy="70" r="60"></circle>
+                    <circle cx="70" cy="70" r="60" class="progress"></circle>
+                </svg>
+                <div class="gauge-text">CSS</div>
+            </div>
+        </div>
+
+        <div class="gauge-card">
+            <div class="gauge" data-percent="85">
+                <svg>
+                    <circle cx="70" cy="70" r="60"></circle>
+                    <circle cx="70" cy="70" r="60" class="progress"></circle>
+                </svg>
+                <div class="gauge-text">JavaScript</div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SPEED BARS -->
+    <section class="speed-bars">
+
+        <div class="bar">
+            <h3>React JS</h3>
+            <div class="bar-track">
+                <div class="bar-fill" data-width="88%"></div>
+            </div>
+        </div>
+
+        <div class="bar">
+            <h3>Node JS</h3>
+            <div class="bar-track">
+                <div class="bar-fill" data-width="80%"></div>
+            </div>
+        </div>
+
+        <div class="bar">
+            <h3>MongoDB</h3>
+            <div class="bar-track">
+                <div class="bar-fill" data-width="75%"></div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
